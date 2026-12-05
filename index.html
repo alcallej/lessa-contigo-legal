@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Política de privacidad — LESSA contigo</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6faf9;
+      --surface: #ffffff;
+      --text: #102420;
+      --muted: #4b635e;
+      --accent: #0b7a6c;
+      --accent-bright: #14a08a;
+      --warm: #f5a524;
+      --border: #d9e7e4;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c1715;
+        --surface: #12221f;
+        --text: #e9f3f0;
+        --muted: #9eb6b0;
+        --accent: #38c2ab;
+        --accent-bright: #5ad4bf;
+        --warm: #f5b342;
+        --border: #1e3530;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1.25rem 4rem;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+
+    main {
+      max-width: 72ch;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: clamp(1.5rem, 4vw, 2.75rem);
+    }
+
+    header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      background: color-mix(in srgb, var(--accent) 14%, transparent);
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.6rem, 3.5vw, 2.1rem);
+      line-height: 1.2;
+    }
+
+    .meta {
+      margin: 0.25rem 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    h2 {
+      margin: 2rem 0 0.75rem;
+      font-size: 1.22rem;
+      color: var(--accent);
+    }
+
+    p {
+      margin: 0.75rem 0;
+    }
+
+    ul {
+      margin: 0.75rem 0;
+      padding-left: 1.35rem;
+    }
+
+    li {
+      margin: 0.45rem 0;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      padding: 0.1rem 0.35rem;
+      border-radius: 5px;
+      background: color-mix(in srgb, var(--accent) 10%, transparent);
+    }
+
+    a {
+      color: var(--accent-bright);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .contact-box {
+      margin-top: 1rem;
+      padding: 0.85rem 1rem;
+      border-left: 4px solid var(--warm);
+      background: color-mix(in srgb, var(--warm) 10%, transparent);
+      border-radius: 0 8px 8px 0;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">LESSA contigo</span>
+      <h1>Política de privacidad de LESSA contigo</h1>
+      <p class="meta">Última actualización: 4 de diciembre de 2026</p>
+    </header>
+
+    <p>
+      LESSA contigo es una app gratuita y sin fines de lucro para aprender y usar la Lengua de Señas
+      Salvadoreña (LESSA). Esta política explica qué datos usa la app, dónde se guardan y qué control
+      tienes sobre ellos.
+    </p>
+
+    <div class="contact-box">
+      <strong>Responsable:</strong> Alex Callejas.<br>
+      <strong>Contacto:</strong> <a href="mailto:alexcallej.dev@gmail.com">alexcallej.dev@gmail.com</a>
+    </div>
+
+    <h2>Resumen</h2>
+    <ul>
+      <li>La app funciona sin conexión y no tiene permiso para usar internet: no envía datos a ningún servidor.</li>
+      <li>No hay cuentas, publicidad, compras ni herramientas de analítica o rastreo.</li>
+      <li>Todo lo que guarda la app queda en tu teléfono. Solo sale de él si tú decides compartirlo.</li>
+    </ul>
+
+    <h2>Datos que se guardan en tu teléfono</h2>
+    <ul>
+      <li><strong>Progreso de aprendizaje</strong>: ejercicios resueltos, repasos pendientes, puntos, rachas, logros y preferencias (meta diaria, sonido, estilo del avatar, recordatorio). Cuando el teléfono lo permite, el progreso se guarda cifrado.</li>
+      <li><strong>Recordatorio diario</strong>: si lo activas, la app programa una notificación en el propio teléfono.</li>
+    </ul>
+
+    <h2>Cámara</h2>
+    <p>
+      La app usa la cámara para la práctica de señas, el espejo de «Practicar» y el traductor de señas a
+      texto. Las imágenes se analizan en el teléfono para detectar la posición de la mano y <strong>no se
+      guardan ni se envían</strong>, salvo en el modo de revisión que se describe abajo. Puedes negar o retirar
+      el permiso de cámara cuando quieras; la app se puede usar sin él.
+    </p>
+
+    <h2>Modo de revisión LESSA</h2>
+    <p>
+      El modo de revisión es solo para personas que reciben un código del equipo de LESSA contigo para
+      revisar las animaciones. Al activarlo, la app te pide un consentimiento explícito y guarda en una
+      carpeta privada del teléfono:
+    </p>
+    <ul>
+      <li><strong>Tu alias</strong> (el nombre que elijas, no tiene por qué ser el real) y el código de acceso.</li>
+      <li><strong>Tus decisiones</strong> sobre cada animación (correcta, por corregir u omitida), los aspectos marcados y tus notas.</li>
+      <li><strong>Los puntos de tu mano</strong> (coordenadas de la mano detectadas por la cámara, sin imagen) cuando te grabas haciendo una seña.</li>
+      <li><strong>El video de tu grabación</strong>, solo si aceptas guardar video. El video muestra tu cara y no lleva sonido. Si lo envías, el equipo extrae de él, en su computadora, los puntos de tus dos manos, de tu cuerpo (hombros, codos, muñecas y nariz) y de las expresiones de tu cara.</li>
+    </ul>
+    <p>
+      Puedes retirar el consentimiento de video y borrar toda tu revisión del teléfono en cualquier
+      momento desde la pantalla del modo de revisión.
+    </p>
+    <p>
+      <strong>Exportar la revisión</strong>: solo si tú pulsas «Exportar revisión», la app crea un archivo <code>.zip</code> y
+      abre el menú de compartir del teléfono para que elijas cómo enviarlo (por ejemplo, por correo o
+      mensajería) al equipo de LESSA contigo. El equipo usa esos datos únicamente para corregir y validar
+      las animaciones de LESSA y para mejorar el reconocimiento de señas de la app. No se venden ni se
+      ceden a terceros. Para pedir que se borren los datos que enviaste, escribe a
+      <a href="mailto:alexcallej.dev@gmail.com">alexcallej.dev@gmail.com</a> indicando tu alias.
+    </p>
+
+    <h2>Compartir</h2>
+    <p>
+      Si usas «Compartir» (por ejemplo, una tarjeta de logro o una revisión), el contenido se envía a la
+      app que elijas en el menú de compartir del teléfono. Esa app tiene su propia política de privacidad.
+    </p>
+
+    <h2>Niñas, niños y adolescentes</h2>
+    <p>
+      La app no pide datos personales para aprender. El modo de revisión está pensado para personas
+      adultas y solo se activa con un código del equipo.
+    </p>
+
+    <h2>Cómo borrar tus datos</h2>
+    <ul>
+      <li><strong>Toda la información de la app</strong>: desinstálala o borra sus datos desde los ajustes del teléfono.</li>
+      <li><strong>Solo la revisión</strong>: en el modo de revisión, «Borrar mi revisión de este teléfono».</li>
+    </ul>
+
+    <h2>Cambios en esta política</h2>
+    <p>
+      Si cambia la forma en que la app usa los datos, se actualizará esta política y su fecha.
+    </p>
+  </main>
+</body>
+</html>
